@@ -1,0 +1,5 @@
+customer_id,first_name,last_name,email,signup_date,is_active
+1001,Jane,Doe,jane.doe@example.com,2024-10-01,true
+1002,John,Smith,john.smith@example.com,2024-10-05,true
+1003,Alice,Wu,alice.wu@example.com,2024-10-06,false
+1004,Bob,Lee,bob.lee@example.com,2024-10-07,true
